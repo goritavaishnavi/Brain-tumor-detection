@@ -1,0 +1,6 @@
+Python  
+TensorFlow 
+Keras  
+NumPy  
+Pillow  
+Tkinter 
